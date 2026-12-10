@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # STEP 1: Load the well and keep only the reservoir zone
-well_file = r"C:\Users\Aminku Iqmal\OneDrive\Documents\XGBOOST Project\Training_wells\16_2-7.csv"     # your well log file (change this)
+well_file = r"YOUR_FILE_HERE"     # your well log file (change this)
 top, base = 1940,1965         # reservoir depth range in metres (change these accordingly)
 
 df = pd.read_csv(well_file)
