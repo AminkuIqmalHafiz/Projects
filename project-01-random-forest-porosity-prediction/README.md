@@ -30,6 +30,6 @@ In this project, I delve into the two worlds of petroleum engineering and machin
   - **APIs**: None
 
 ## Disclaimer :
-The dataset disclaimer has been stated in the [Project Introduction](Project%201%20-%20Rand.Forest%20on%20Density-Porosity%20Log/Project_Introduction.ipynb). All Rights Reserved.
+The dataset disclaimer has been stated in the [Project Introduction](https://github.com/AminkuIqmalHafiz/Projects/blob/main/project-01-random-forest-porosity-prediction/Project_1/Project1_Introduction.ipynb). All Rights Reserved.
   
 
