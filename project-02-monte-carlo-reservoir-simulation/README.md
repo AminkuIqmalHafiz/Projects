@@ -9,8 +9,8 @@ In this project, I integrate the knowledge of probabilistic modelling & petroleu
 ## Throughout the project, I simultaneously learn about ;
 
   ## Petroleum Engineering :
-  -  The Importance of checking the Oil Initially In Place (OOIP) before making further desicion.
-  -  Tangibly applying Archies' Equation to derive water saturation.
+  -  The Importance of checking the Oil Initially In Place (OOIP) before making further decision.
+  -  Tangibly applying Archie's Equation to derive water saturation.
   -  Using Bulk density from real well data to derive porosity.
   
   ## Statistics :
