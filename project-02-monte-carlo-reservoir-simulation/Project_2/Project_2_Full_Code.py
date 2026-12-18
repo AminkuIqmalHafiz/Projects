@@ -25,7 +25,7 @@ df["PHI"] = df["PHI"].clip(0.001, 0.5)   # keep porosity in a sensible range
 
 
 # STEP 3: Water saturation from Archie's equation
-Rw = 0.05   # formation water resistivity (ohm-m). This is a GUESS. Use your well's real value.
+Rw = 0.05   # formation water resistivity (ohm-m).
 a, m, n = 1.0, 2.0, 2.0 # We use the default values for clean sandstone. Change these if you have a different rock type.
 
 df["SW"] = ((a * Rw) / ((df["PHI"] ** m) * df["RDEP"])) ** (1 / n)
@@ -61,13 +61,13 @@ def ooip_function(A, h, phi_mean, phi_std, sw_mean, sw_std, B, B_std):
     return 7758 * A * h * phi * (1 - sw) / Bo
 
 A = 1000    # area in acres (from your map / seismic, NOT from the well log)
-Bo = 1.2    # oil formation volume factor (from lab PVT report, NOT from the well log)
+Bo = 1.2    # oil formation volume factor (from lab PVT report, not from the well log)
 Bo_std = 0.05  # standard deviation of Bo
 
 ooip = ooip_function(A, h_ft, phi_mean, phi_std, sw_mean, sw_std, Bo, Bo_std) / 1e6  # in MMSTB
 
 # STEP 6: Results of the Monte Carlo simulation
-# Oil industry rule: P90 is the LOW case (90% chance to have at least this much)
+# Oil industry rule: P90 is the Lower case (90% chance to have at least this much)
 p90 = np.percentile(ooip, 10)
 p50 = np.percentile(ooip, 50)
 p10 = np.percentile(ooip, 90)
