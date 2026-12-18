@@ -11,7 +11,7 @@ AminkuIqmalHafiz-Projects is a collection of my project as a part of my learning
 ## **Index**
 - **Project 1** : Using Random Forest Regressor to Estimate Density-Porosity Well Log Readings
 - **Project 2** : Probabilistic Reservoir Performance and Uncertainty Quantification
-- **Project 3** : Reservoir History Matching Using Numerical Optimisation (*In Progress*)
+- **Project 3** : Reservoir Characteristics Engine (*In Progress*)
 - **Project 4** : Energy Market Quantitative Risk Analytics (*Planned*)
 - **(Will add more on any upcoming projects)**
 
